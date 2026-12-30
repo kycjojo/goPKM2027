@@ -62,11 +62,12 @@ Agar tidak dicap *"sudah pernah dibuat"*, kita secara jujur mengutip produk/rise
 
 ### B. Keunggulan Teknis Desain Ini
 1. **Mikrofon Digital I2S (`INMP441`):** Langsung mengirim data audio digital bersih ke ESP32-S3 — **tidak perlu merancang rangkaian pre-amp analog op-amp dari nol** yang rawan gagal bagi tim Informatika!
-2. **Driver Haptik Khusus (`DRV2605L` + Motor LRA):** Bukan sekadar motor getar on/off biasa, tapi punya pustaka efek getaran presisi sehingga pola getar *"Klakson"*, *"Sirene"*, *"Alarm"*, dan *"Dipanggil Nama"* benar-benar terasa berbeda di kulit pergelangan.
+2. **Driver Haptik Khusus (`DRV2605L` + Motor LRA) & *Smart Haptic Alarm*:** Bukan sekadar motor getar on/off biasa, tapi punya pustaka efek getaran presisi sehingga pola getar *"Klakson"*, *"Sirene"*, *"Alarm"*, dan *"Dipanggil Nama"* terasa berbeda di kulit pergelangan — sekaligus berfungsi sebagai **alarm bangun tidur bergetar bertingkat** (sangat membantu Teman Tuli bangun tidur tanpa mengandalkan suara alarm HP).
 3. ***Few-Shot Keyword Spotting* untuk Nama Panggilan:**
    - Pengguna/keluarga cukup membuka halaman pengaturan lokal di HP (terhubung ke WiFi-AP/BLE jam tangan) lalu **merekam nama panggilan 3–5 kali** (disarankan dari suara laki-laki & perempuan agar tahan perbedaan nada suara).
    - Jam langsung menyimpan vektor fiturnya di memori internal (*flash*) dan mengenalinya secara ***offline*** tanpa perlu melatih ulang jaringan saraf!
 4. **Privasi 100% Terjaga:** Karena seluruh pemrosesan audio terjadi secara lokal (*on-device*) di ESP32-S3, tidak ada rekaman percakapan yang dikirim ke server/cloud.
+5. **Fitur Pendukung Harian (*Zero* Tambahan Hardware):** Selain alarm bangun tidur bergetar bertingkat, jam tangan juga mendukung pengenalan suara rumah tangga (ketukan pintu/bel rumah, tangisan bayi) serta indikator tingkat kebisingan ruangan secara visual.
 
 ---
 
